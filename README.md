@@ -178,6 +178,7 @@ npx skills add full-aigc-skills/dreamina-skills --skill jimeng-prompt-text2image
 | [full-stack-skills](https://github.com/partme-ai/full-stack-skills) | 690+ 全栈开发技能（51 包） |
 | [full-statck-skills](https://github.com/full-statck-skills) | 42+ 技能包组织 |
 | [baoyu-skills](https://github.com/JimLiu/baoyu-skills) | Baoyu 精选 AI Agent Skills |
+| [Giky API · B2B 讲解镜头规划](https://github.com/shisan12323/giky-api-visual-planner/tree/7e894edac96bd933d539e4aea6cf74e843b023b6/skills/giky-b2b-explainer-motion) | 从业务流程文字简报规划短镜头，核对视频参数并先做费用估算。公开目录免 Giky API Key，生成另需账号和预付余额。 |
 
 > 💡 **贡献**：发现了优秀的 AIGC 技能或资源？请看[贡献指南](#贡献指南)。
 
