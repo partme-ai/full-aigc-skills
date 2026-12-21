@@ -159,6 +159,7 @@ In addition to our own skill packages, we track the best AIGC resources across t
 | [RVC](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion) | 25k+ | Voice conversion |
 | [Whisper](https://github.com/openai/whisper) | 75k+ | Speech recognition |
 | [So-VITS-SVC](https://github.com/svc-develop-team/so-vits-svc) | 25k+ | Singing voice conversion |
+| [Producer MCP](https://github.com/AceDataCloud/ProducerMCP) | 3 | Separate vocals from accompaniment and retrieve the stems by task ID through a metered API |
 
 ### 🧩 Multimodal & Tools
 

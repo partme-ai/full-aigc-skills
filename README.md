@@ -155,6 +155,7 @@ npx skills add full-aigc-skills/dreamina-skills --skill jimeng-prompt-text2image
 | [RVC](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion) | 25k+ | 声音转换 |
 | [Whisper](https://github.com/openai/whisper) | 75k+ | 语音识别 |
 | [So-VITS-SVC](https://github.com/svc-develop-team/so-vits-svc) | 25k+ | 歌声转换 |
+| [Producer MCP](https://github.com/AceDataCloud/ProducerMCP) | 3 | 让 Agent 把歌曲拆成人声和伴奏，并按原任务 ID 查回分轨结果；需要按量 API |
 
 ### 🧩 多模态与平台
 
